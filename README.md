@@ -1,3 +1,3 @@
-# Fooddot privacy policy
+# IngrediPick privacy policy
 
-The privacy policy for the Fooddot iPhone app: https://cascius.github.io/fooddot-privacy/
+The privacy policy for the IngrediPick iPhone app: https://cascius.github.io/fooddot-privacy/
